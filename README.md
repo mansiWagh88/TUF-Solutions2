@@ -6,18 +6,19 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **2** | 0 | 2 | 0 | `2026-12-24` |
+| **3** | 0 | 3 | 0 | `2026-12-25` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (2)
+### DSA (3)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Find minimum in Rotated Sorted Array](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array) | [Solution-2](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-24` |
 | 0002 | [Find Peak Element](./DSA/Binary-Search/find-peak-element) | [Solution-2](./DSA/Binary-Search/find-peak-element/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
+| 0003 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
 
 ---
 
