@@ -6,20 +6,21 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **4** | 0 | 4 | 0 | `2026-12-26` |
+| **5** | 0 | 5 | 0 | `2026-12-26` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Find minimum in Rotated Sorted Array](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array) | [Solution-2](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-24` |
 | 0002 | [Find Peak Element](./DSA/Binary-Search/find-peak-element) | [Solution-2](./DSA/Binary-Search/find-peak-element/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
-| 0003 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
-| 0004 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0003 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0004 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
+| 0005 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 
 ---
 
