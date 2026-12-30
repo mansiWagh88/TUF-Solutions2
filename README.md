@@ -6,24 +6,25 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **8** | 0 | 7 | 1 | `2026-12-30` |
+| **9** | 0 | 8 | 1 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (8)
+### DSA (9)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [Find minimum in Rotated Sorted Array](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array) | [Solution-2](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-24` |
-| 0002 | [Find Nth root of a number](./DSA/Binary-Search/find-nth-root-of-a-number) | [Solution-2](./DSA/Binary-Search/find-nth-root-of-a-number/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-29` |
-| 0003 | [Find Peak Element](./DSA/Binary-Search/find-peak-element) | [Solution-2](./DSA/Binary-Search/find-peak-element/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
-| 0004 | [Find Peak Element - II](./DSA/Binary-Search/find-peak-element-ii) | [Solution-2](./DSA/Binary-Search/find-peak-element-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-28` |
-| 0005 | [Koko eating bananas](./DSA/Binary-Search/koko-eating-bananas) | [Solution-2](./DSA/Binary-Search/koko-eating-bananas/Solution-2.java) | 🔴 Hard | `Binary-Search` | `2026-12-30` |
-| 0006 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
-| 0007 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
-| 0008 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0001 | [Aggressive Cows](./DSA/Binary-Search/aggressive-cows) | [Solution-2](./DSA/Binary-Search/aggressive-cows/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-30` |
+| 0002 | [Find minimum in Rotated Sorted Array](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array) | [Solution-2](./DSA/Binary-Search/find-minimum-in-rotated-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-24` |
+| 0003 | [Find Nth root of a number](./DSA/Binary-Search/find-nth-root-of-a-number) | [Solution-2](./DSA/Binary-Search/find-nth-root-of-a-number/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-29` |
+| 0004 | [Find Peak Element](./DSA/Binary-Search/find-peak-element) | [Solution-2](./DSA/Binary-Search/find-peak-element/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
+| 0005 | [Find Peak Element - II](./DSA/Binary-Search/find-peak-element-ii) | [Solution-2](./DSA/Binary-Search/find-peak-element-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-28` |
+| 0006 | [Koko eating bananas](./DSA/Binary-Search/koko-eating-bananas) | [Solution-2](./DSA/Binary-Search/koko-eating-bananas/Solution-2.java) | 🔴 Hard | `Binary-Search` | `2026-12-30` |
+| 0007 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0008 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
+| 0009 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 
 ---
 
