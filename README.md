@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **10** | 0 | 8 | 2 | `2026-12-31` |
+| **11** | 0 | 9 | 2 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (10)
+### DSA (11)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -23,9 +23,10 @@
 | 0005 | [Find Peak Element](./DSA/Binary-Search/find-peak-element) | [Solution-2](./DSA/Binary-Search/find-peak-element/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
 | 0006 | [Find Peak Element - II](./DSA/Binary-Search/find-peak-element-ii) | [Solution-2](./DSA/Binary-Search/find-peak-element-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-28` |
 | 0007 | [Koko eating bananas](./DSA/Binary-Search/koko-eating-bananas) | [Solution-2](./DSA/Binary-Search/koko-eating-bananas/Solution-2.java) | 🔴 Hard | `Binary-Search` | `2026-12-30` |
-| 0008 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
-| 0009 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
-| 0010 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0008 | [Majority Element-I](./DSA/General/majority-element-i) | [Solution-3](./DSA/General/majority-element-i/Solution-3.java) | 🟡 Medium | `General` | `2026-12-31` |
+| 0009 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0010 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
+| 0011 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 
 ---
 
