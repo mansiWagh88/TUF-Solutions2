@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **14** | 0 | 12 | 2 | `2026-12-31` |
+| **15** | 0 | 12 | 3 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (14)
+### DSA (15)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -26,10 +26,11 @@
 | 0008 | [Koko eating bananas](./DSA/Binary-Search/koko-eating-bananas) | [Solution-2](./DSA/Binary-Search/koko-eating-bananas/Solution-2.java) | 🔴 Hard | `Binary-Search` | `2026-12-30` |
 | 0009 | [Majority Element-I](./DSA/General/majority-element-i) | [Solution-3](./DSA/General/majority-element-i/Solution-3.java) | 🟡 Medium | `General` | `2026-12-31` |
 | 0010 | [Majority Element-II](./DSA/General/majority-element-ii) | [Solution-2](./DSA/General/majority-element-ii/Solution-2.java) | 🟡 Medium | `General` | `2026-12-31` |
-| 0011 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [Solution-2](./DSA/Arrays/maximum-product-subarray-in-an-array/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-31` |
-| 0012 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
-| 0013 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
-| 0014 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0011 | [Matrix Median](./DSA/Binary-Search/matrix-median) | [Solution-2](./DSA/Binary-Search/matrix-median/Solution-2.java) | 🔴 Hard | `Binary-Search` | `2027-01-01` |
+| 0012 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [Solution-2](./DSA/Arrays/maximum-product-subarray-in-an-array/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-31` |
+| 0013 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0014 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
+| 0015 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 
 ---
 
