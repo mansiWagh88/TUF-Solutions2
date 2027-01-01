@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **15** | 0 | 12 | 3 | `2027-01-01` |
+| **16** | 0 | 13 | 3 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (15)
+### DSA (16)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -31,6 +31,7 @@
 | 0013 | [Search in 2D matrix - II](./DSA/Binary-Search/search-in-2d-matrix-ii) | [Solution-2](./DSA/Binary-Search/search-in-2d-matrix-ii/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 | 0014 | [Search in rotated sorted array-II](./DSA/Binary-Search/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Binary-Search/search-in-rotated-sorted-array-2/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-25` |
 | 0015 | [Single element in sorted array](./DSA/Binary-Search/single-element-in-sorted-array) | [Solution-2](./DSA/Binary-Search/single-element-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0016 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [Solution-3](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/Solution-3.java) | 🟡 Medium | `Arrays` | `2027-01-01` |
 
 ---
 
